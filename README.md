@@ -29,4 +29,5 @@ This survey has to be presented in English uploading a .zip file, with the power
 
 After each talk, some short open debate is expected.
 
-List of Assignments:
+Assignment:
+EA in Materials Science
